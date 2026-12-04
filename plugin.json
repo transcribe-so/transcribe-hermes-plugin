@@ -1,0 +1,29 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "transcribe-so",
+  "version": "1.0.0",
+  "description": "Connects the agent to the hosted transcribe.so MCP server: find who said what and exactly when in a YouTube video, podcast or recording, with transcripts, chapters, quotes with timestamps, subtitles, translations and clips. Sign in with your transcribe.so account.",
+  "author": {
+    "name": "transcribe.so",
+    "email": "support@transcribe.so",
+    "url": "https://transcribe.so"
+  },
+  "homepage": "https://transcribe.so/developers",
+  "repository": "https://github.com/transcribe-so/transcribe-hermes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "transcription",
+    "speech-to-text",
+    "podcast",
+    "video",
+    "subtitles",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "servers": {
+        "transcribe-so": { "trust": "untrusted" }
+      }
+    }
+  }
+}
